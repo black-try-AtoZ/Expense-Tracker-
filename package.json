@@ -1,0 +1,13 @@
+{
+  "name": "expense-tracker-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@8",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev:api": "pnpm --filter @apps/api dev",
+    "dev:web": "pnpm --filter @apps/web-frontend dev",
+    "build": "pnpm -w build",
+    "lint": "pnpm -w lint"
+  }
+}

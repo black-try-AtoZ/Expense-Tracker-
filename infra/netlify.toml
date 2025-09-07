@@ -1,0 +1,3 @@
+[build]
+  command = "pnpm -w build"
+  publish = "apps/web-frontend/dist"
